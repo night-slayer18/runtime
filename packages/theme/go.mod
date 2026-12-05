@@ -3,7 +3,7 @@ module github.com/runtime-sh/runtime/packages/theme
 go 1.25.0
 
 require (
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/muesli/termenv v0.16.0
 )
 
