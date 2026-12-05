@@ -3,8 +3,8 @@ module github.com/runtime-sh/runtime/packages/tui
 go 1.25.0
 
 require (
-	github.com/charmbracelet/bubbles v1.0.0
-	github.com/charmbracelet/bubbletea v1.3.10
+	github.com/charmbracelet/bubbles v1.0.1
+	github.com/charmbracelet/bubbletea v1.3.11
 )
 
 require (
